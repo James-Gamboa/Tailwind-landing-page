@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx --ignore-path .gitignore",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "audit:prod": "npm audit --omit=dev --audit-level high",
     "audit:node": "is-my-node-vulnerable",
     "audit:signatures": "npm audit signatures",
