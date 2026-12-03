@@ -39,7 +39,7 @@ export default function Features() {
             <div className="max-w-xl md:max-w-none md:w-full mx-auto md:col-span-7 lg:col-span-6 md:mt-6" data-aos="fade-right">
               <div className="md:pr-4 lg:pr-12 xl:pr-16 mb-8">
                 <h3 className="h3 mb-3">Powerful suite of tools</h3>
-                <p className="text-xl text-gray-600">Empower your team with our powerful suite of tools designed to streamline workflows. We understand the importance of collaboration, which is why we've integrated top-notch security and administrative features into our ecosystem. Take your teamwork to new heights with simplicity and efficiency</p>
+                <p className="text-xl text-gray-600">Empower your team with our powerful suite of tools designed to streamline workflows. We understand the importance of collaboration, which is why we&apos;ve integrated top-notch security and administrative features into our ecosystem. Take your teamwork to new heights with simplicity and efficiency</p>
               </div>
               <div className="mb-8 md:mb-0">
                 <a
